@@ -1,12 +1,5 @@
 # Java CLI Build - Car Booking System
 
-- **Course:** Java CLI Build
-- **Prepared for:** Amigoscode Academy Students
-- **Level:** Junior/Mid-Level Java Engineering
-- **Repository:** [github.com/amigoscode/java-master-class](https://github.com/amigoscode/java-master-class)
-
----
-
 ## 1. Project Overview
 
 Build a **Car Booking CLI System** from scratch and progressively refactor it through 6 phases, applying core Java concepts and software engineering best practices at each stage.
